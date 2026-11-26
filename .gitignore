@@ -1,0 +1,11 @@
+# macOS / Windows metadata and temporary artifacts
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+*.tmp
+*.swp
+
+# Reference copies of other projects (none present; kept if added later)
+Copia de */
+Backup_old/
